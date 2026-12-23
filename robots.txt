@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://RKPatel-1996.github.io/xav_2026_2027/sitemap.xml
